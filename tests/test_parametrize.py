@@ -10,3 +10,4 @@ from ai_assistant.api import normalize_name
 )
 def test_normalize_name(input_name, expected):
     assert normalize_name(input_name) == expected
+
